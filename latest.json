@@ -1,0 +1,26 @@
+{
+  "alcance": "sopela-arrietara",
+  "atribucion": {
+    "api_gratuita": "solo_uso_no_comercial",
+    "cambios": "normalizacion_y_seleccion_48h_sin_rellenar_ausencias",
+    "licencia_datos": "CC BY 4.0",
+    "texto": "Weather data by Open-Meteo.com",
+    "url": "https://open-meteo.com/"
+  },
+  "caducidad_utc": "2026-12-26T06:00:00Z",
+  "ciclo": "ciclo-20261224T060007Z",
+  "clave_id": "uhin-forecast-ai-prod-2026-12-01",
+  "contrato_version": "3.0.0",
+  "estado_ciclo": "completo",
+  "fuentes": {
+    "marine": "actualizado",
+    "weather": "actualizado"
+  },
+  "importacion_real": true,
+  "modo": "produccion_experimental",
+  "proveedor": "UHIN FORECAST AI · Experimental",
+  "publicable": true,
+  "ruta": "ciclos/ciclo-20261224T060007Z.json",
+  "secuencia": 2,
+  "sha256_canonico": "1a05f416efd09ce2db846d55672f5b41c315be53ef148ad043554a0d78c0c79c"
+}
