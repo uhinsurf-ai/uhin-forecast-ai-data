@@ -1,0 +1,17 @@
+{
+  "caducidad_utc": "2027-01-01T06:00:00Z",
+  "ciclo": "ciclo-20261230T060014Z",
+  "clave_id": "uhin-forecast-ai-prod-2026-12-01",
+  "generado_utc": "2026-12-30T06:02:09Z",
+  "importacion_real": true,
+  "publicable": true,
+  "secuencia": 8,
+  "sha256_canonico": "2fe067075a40c34c9288e788893a6e3f47520632cce3d4ba4664ff1893b0bc93",
+  "sintetico": false,
+  "verificacion": {
+    "caducado": false,
+    "errores": [],
+    "usable_como_actual": true,
+    "valido": true
+  }
+}
