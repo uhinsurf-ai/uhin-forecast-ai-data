@@ -7,20 +7,20 @@
     "texto": "Weather data by Open-Meteo.com",
     "url": "https://open-meteo.com/"
   },
-  "caducidad_utc": "2027-01-03T06:00:00Z",
-  "ciclo": "ciclo-20270101T060022Z",
+  "caducidad_utc": "2027-01-04T06:00:00Z",
+  "ciclo": "ciclo-20270102T060040Z",
   "clave_id": "uhin-forecast-ai-prod-2026-12-01",
   "contrato_version": "3.0.0",
-  "estado_ciclo": "completo",
+  "estado_ciclo": "parcial",
   "fuentes": {
     "marine": "actualizado",
-    "weather": "actualizado"
+    "weather": "fallo_sin_datos_actuales"
   },
   "importacion_real": true,
   "modo": "produccion_experimental",
   "proveedor": "UHIN FORECAST AI · Experimental",
   "publicable": true,
-  "ruta": "ciclos/ciclo-20270101T060022Z.json",
-  "secuencia": 10,
-  "sha256_canonico": "8ac3282f56b28771b161ca85b4edbe5aea158949c7b25f79d8795e3f1ea7e673"
+  "ruta": "ciclos/ciclo-20270102T060040Z.json",
+  "secuencia": 11,
+  "sha256_canonico": "c9ff7cca4e729af37cd51776078c6a5009f5a079696c6a6b23298e303f7badb2"
 }
